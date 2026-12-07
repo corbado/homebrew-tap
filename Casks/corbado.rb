@@ -1,8 +1,8 @@
 cask "corbado" do
-  version "3.4.0"
-  sha256 "2182b1d7203cfb63a32815dda3e329eab47d317381f1777bf46f09945dda0f5d"
+  version "3.5.0"
+  sha256 "9db3cc39085685e58763851f30fb51b8aab38c739843e5d2761e95ffd84709a6"
 
-  url "https://github.com/corbado/homebrew-tap/releases/download/v3.4.0/corbado-3.4.0-darwin-arm64.tar.gz"
+  url "https://github.com/corbado/homebrew-tap/releases/download/v3.5.0/corbado-3.5.0-darwin-arm64.tar.gz"
   name "Corbado Observe CLI"
   desc "Command-line client for Corbado Observe"
   homepage "https://www.corbado.com"
